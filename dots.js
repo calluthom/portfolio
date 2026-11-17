@@ -16,7 +16,7 @@
   // Touch screens never get a hover position, so show dots evenly instead.
   const noHover = matchMedia("(hover: none)");
   const pointer = { x: -1e4, y: -1e4 };
-  let w, h, fade, cols, rows, dots, grid, colors;
+  let w, h, fade, cols, rows, dots, grid, colors, seededWidth;
 
   function readColors() {
     const style = getComputedStyle(document.documentElement);
@@ -34,10 +34,8 @@
     return 0;
   }
 
-  function init() {
+  function resize() {
     const dpr = Math.min(devicePixelRatio || 1, 2);
-    // Mobile URL bars resize the viewport while scrolling; only reshuffle on width changes.
-    const reseed = innerWidth !== w;
     w = innerWidth;
     h = innerHeight;
     fade = Math.max(w, h) * 0.6;
@@ -48,10 +46,12 @@
     cols = Math.ceil(w / LINK);
     rows = Math.ceil(h / LINK);
     grid = Array.from({ length: cols * rows }, () => []);
-    if (!reseed) return;
+  }
 
+  function seed() {
+    seededWidth = w;
     // Density by area, capped so large monitors stay cheap.
-    const count = Math.min(500, Math.round((w * h) / 3500));
+    const count = Math.min(1000, Math.round((w * h) / 1600));
     dots = Array.from({ length: count }, (_, i) => ({
       i,
       x: Math.random() * w,
@@ -156,15 +156,21 @@
 
   let resizeTimer;
   addEventListener("resize", () => {
+    // Resize the bitmap right away, or CSS stretches the old one until the debounce fires.
+    resize();
+    draw();
     clearTimeout(resizeTimer);
+    // Mobile URL bars change the height while scrolling; only reshuffle on width changes.
     resizeTimer = setTimeout(() => {
-      init();
+      if (w === seededWidth) return;
+      seed();
       draw();
     }, 150);
   });
 
   readColors();
-  init();
+  resize();
+  seed();
   // Reduced motion: no drift, the network still follows the pointer.
   if (reducedMotion.matches) draw();
   else requestAnimationFrame(loop);
