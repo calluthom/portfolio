@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Callum Thomas | Full Stack Software Engineer</title>
+  <meta name="description" content="Callum Thomas, full stack software engineer in Victoria, BC. Web, mobile, TV, and now elections.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="dots.js" defer></script>
+</head>
+<body>
+  <canvas class="dots" aria-hidden="true"></canvas>
+
+  <main>
+    <header class="intro">
+      <h1>Callum Thomas</h1>
+      <p class="title"><a href="https://www.change.vote/">Full Stack Software Engineer</a></p>
+      <p class="location">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+        Victoria, BC, Canada
+      </p>
+      <nav class="socials" aria-label="Links">
+        <!-- TODO: add a personal email: <a href="mailto:you@example.com" aria-label="Email"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a> -->
+        <a href="https://github.com/calluthom" aria-label="GitHub">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/callumthomas-developer/" aria-label="LinkedIn">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+      </nav>
+    </header>
+
+    <section aria-labelledby="about">
+      <h2 id="about">About</h2>
+      <p>
+        I've shipped software to just about every screen people use: phones, browsers, and the TV in
+        your living room. Over 7+ years I've built production web and mobile apps in TypeScript,
+        React and React Native, with a focus on scalable architecture, clean UI composition, and
+        codebases that stay maintainable at millions of users.
+      </p>
+      <p>
+        I like owning features end to end, from API design and data flow with backend teams through
+        to a reliable release. Working across cross-platform and native mobile has given me a
+        pragmatic take on performance, usability and long-term maintainability. Today I'm building
+        <a class="inline-logo" href="https://www.change.vote/"><img src="images/logos/change.vote.png" alt="" width="12" height="12">Change.Vote</a>,
+        helping voters understand what's on their ballot.
+      </p>
+    </section>
+
+    <section aria-labelledby="work">
+      <h2 id="work">Work Experience</h2>
+
+      <article class="job">
+        <div class="job-head">
+          <h3><img src="images/logos/change.org.png" alt="" width="16" height="16"> Change.org</h3>
+          <span class="badge">Remote</span>
+          <span class="dates">Feb 2026 – Present</span>
+        </div>
+        <p class="role">Full Stack Software Engineer</p>
+        <p>
+          Building
+          <a class="inline-logo" href="https://www.change.vote/"><img src="images/logos/change.vote.png" alt="" width="12" height="12">Change.Vote</a>,
+          a civic-tech platform that helps voters research what's on their ballot.
+        </p>
+        <ul>
+          <li>Moved sign-in from Firebase to BetterAuth across the API, web app and auth service in a single cut-over, with a CI guard against regressions.</li>
+          <li>Made the slowest ballot page 20× faster (6s → 0.3s) by bounding a database join, with no schema change.</li>
+          <li>Leading a pilot of agentic end-to-end testing to cut flaky tests.</li>
+        </ul>
+        <ul class="tags" aria-label="Technologies">
+          <li>TypeScript</li><li>React</li><li>Next.js</li><li>NestJS</li><li>GraphQL</li><li>Prisma</li><li>Postgres</li><li>Playwright</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <h3><img src="images/logos/base1.com.png" alt="" width="16" height="16"> BASE1</h3>
+          <span class="badge">Hybrid</span>
+          <span class="dates">Feb 2023 – Feb 2026</span>
+        </div>
+        <p class="role">Functional Consultant</p>
+        <p>
+          Worked on large-scale, consumer-facing apps built with TypeScript and React Native, used by
+          millions of people.
+        </p>
+        <ul>
+          <li>Owned new features, fixes and refactors from architecture and component design through release, with a focus on scalability, reliability and long-term maintainability.</li>
+          <li>Built e-commerce mobile apps in Flutter and native iOS and Android for clients with millions of users, prioritizing clean architecture and strong typing.</li>
+        </ul>
+        <ul class="tags" aria-label="Technologies">
+          <li>TypeScript</li><li>React</li><li>React Native</li><li>Flutter</li><li>iOS</li><li>Android</li><li>E-commerce</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <h3><img src="images/logos/reelgood.com.png" alt="" width="16" height="16"> Reelgood</h3>
+          <span class="badge">Remote</span>
+          <span class="dates">Jun 2019 – Sep 2022</span>
+        </div>
+        <p class="role">Front-end Developer → Mobile Developer</p>
+        <p>
+          Started on web and TV, then moved to mobile in March 2020.
+        </p>
+        <ul>
+          <li>Built web apps in React, Redux and Node.js, and cross-platform TV apps for LG Smart TV, Nvidia Shield and Amazon Fire TV.</li>
+          <li>Shipped production apps to the Amazon Fire App Store, Google Play Store and LG Content Store.</li>
+          <li>Developed, tested and deployed iOS and Android apps, taking projects from mockups to production.</li>
+          <li>Led the refactor of the legacy native apps, improving performance, maintainability and cross-platform interoperability.</li>
+        </ul>
+        <ul class="tags" aria-label="Technologies">
+          <li>JavaScript</li><li>TypeScript</li><li>React</li><li>Redux</li><li>Node.js</li><li>Swift</li><li>iOS</li><li>Android</li><li>TV Platforms (LG, Fire TV, Shield)</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <h3><img src="images/logos/rdbrck.com.png" alt="" width="16" height="16"> Redbrick</h3>
+          <span class="badge">Co-op</span>
+          <span class="dates">May 2017 – Aug 2017</span>
+        </div>
+        <p class="role">Quality Assurance Analyst</p>
+        <p>
+          Wrote and ran test plans for web and software releases in an Agile team, tracking issues
+          through to release in Jira.
+        </p>
+        <ul class="tags" aria-label="Technologies">
+          <li>Test Planning</li><li>Python</li><li>Jira</li>
+        </ul>
+      </article>
+    </section>
+
+    <section aria-labelledby="projects">
+      <h2 id="projects">Projects</h2>
+      <article class="project">
+        <h3>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg>
+          <a href="https://github.com/calluthom/NextMeetingBar">NextMeetingBar</a>
+        </h3>
+        <p>
+          A native macOS menu bar app that shows your next meeting and pings you before it starts.
+          Reads the calendars macOS already syncs, so there's no OAuth and no API keys.
+        </p>
+        <ul class="tags" aria-label="Technologies">
+          <li>Swift</li><li>SwiftUI</li><li>EventKit</li>
+        </ul>
+      </article>
+    </section>
+
+    <section aria-labelledby="skills">
+      <h2 id="skills">Skills</h2>
+      <ul class="tags">
+        <li>TypeScript</li><li>JavaScript</li><li>React / Next.js</li><li>React Native</li><li>Flutter</li><li>Swift / SwiftUI</li><li>Node.js / NestJS</li><li>GraphQL</li><li>Postgres / Prisma</li><li>Playwright</li><li>CI/CD</li><li>Performance</li><li>TV Platforms</li><li>App Store Releases</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

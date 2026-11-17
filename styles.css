@@ -1,0 +1,274 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f7f8fa;
+  --text: #0f172a;
+  --muted: #5b6475;
+  --border: rgb(15 23 42 / 0.12);
+  --tag-bg: #e7eaf0;
+  --tag-text: #1e293b;
+  --dot: #2f7fd1;
+  --accent: #e5484d;
+  --yellow: #d4a20f;
+  --purple: #8e4ec6;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #080b14;
+    --text: #e8ecf4;
+    --muted: #9aa3b5;
+    --border: rgb(148 163 184 / 0.18);
+    --tag-bg: #1c2333;
+    --tag-text: #dbe2ee;
+    --dot: #51a2e9;
+    --accent: #ff4d5a;
+    --yellow: #ffd23f;
+    --purple: #b07cff;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font: 14px/1.6 var(--mono);
+  -webkit-font-smoothing: antialiased;
+}
+
+.dots {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  opacity: 0.3;
+}
+
+main {
+  position: relative;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 72px 20px 96px;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--sans);
+  letter-spacing: -0.01em;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.75rem;
+}
+
+h2 {
+  margin: 44px 0 12px;
+  font-size: 1.25rem;
+}
+
+h3 {
+  margin: 0;
+  font-size: 1rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+p {
+  margin: 0 0 10px;
+  color: var(--muted);
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--dot);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.icon {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: none;
+}
+
+/* Intro */
+.intro .title {
+  margin: 4px 0 2px;
+}
+
+.location {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+}
+
+.location .icon {
+  width: 12px;
+  height: 12px;
+}
+
+.socials {
+  display: flex;
+  gap: 6px;
+}
+
+.socials a {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--muted);
+  transition: color 0.15s, background 0.15s;
+}
+
+.socials a:hover {
+  color: var(--text);
+  background: var(--tag-bg);
+}
+
+/* Work */
+.job {
+  margin-bottom: 28px;
+}
+
+.job-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+}
+
+.job-head img,
+.project img {
+  border-radius: 3px;
+}
+
+.dates {
+  margin-left: auto;
+  font-family: var(--sans);
+  font-size: 13px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.badge {
+  padding: 1px 7px;
+  border-radius: 5px;
+  background: var(--tag-bg);
+  color: var(--tag-text);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.role {
+  margin: 2px 0 6px;
+  color: var(--text);
+}
+
+.job > p:not(.role),
+.job li,
+.project p {
+  font-size: 12px;
+}
+
+.job ul:not(.tags) {
+  margin: 0 0 10px;
+  padding-left: 18px;
+  color: var(--muted);
+}
+
+.inline-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  vertical-align: bottom;
+}
+
+.inline-logo img {
+  border-radius: 2px;
+}
+
+/* Tags */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tags li {
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--tag-bg);
+  color: var(--tag-text);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+/* Projects */
+.project {
+  max-width: 320px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+}
+
+.project h3 {
+  margin-bottom: 8px;
+}
+
+.project h3 a {
+  text-decoration: none;
+}
+
+.project h3 a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 520px) {
+  .dates {
+    margin-left: 0;
+    width: 100%;
+  }
+}
+
+@media print {
+  .dots,
+  .socials {
+    display: none;
+  }
+
+  main {
+    padding-top: 0;
+  }
+}
