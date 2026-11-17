@@ -13,6 +13,8 @@
   ];
 
   const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+  // Touch screens never get a hover position, so show dots evenly instead.
+  const noHover = matchMedia("(hover: none)");
   const pointer = { x: -1e4, y: -1e4 };
   let w, h, fade, cols, rows, dots, grid, colors;
 
@@ -34,12 +36,19 @@
 
   function init() {
     const dpr = Math.min(devicePixelRatio || 1, 2);
+    // Mobile URL bars resize the viewport while scrolling; only reshuffle on width changes.
+    const reseed = innerWidth !== w;
     w = innerWidth;
     h = innerHeight;
     fade = Math.max(w, h) * 0.6;
     canvas.width = w * dpr;
     canvas.height = h * dpr;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    cols = Math.ceil(w / LINK);
+    rows = Math.ceil(h / LINK);
+    grid = Array.from({ length: cols * rows }, () => []);
+    if (!reseed) return;
 
     // Density by area, capped so large monitors stay cheap.
     const count = Math.min(500, Math.round((w * h) / 3500));
@@ -53,10 +62,6 @@
       fill: pickFill(),
       pd: 0,
     }));
-
-    cols = Math.ceil(w / LINK);
-    rows = Math.ceil(h / LINK);
-    grid = Array.from({ length: cols * rows }, () => []);
   }
 
   function step() {
@@ -83,7 +88,8 @@
       const [cx, cy] = cellOf(d);
       grid[cy * cols + cx].push(d);
 
-      ctx.globalAlpha = Math.max(0.12, 1 - d.pd / fade);
+      // Every dot keeps a visible baseline; the pointer brightens the ones near it.
+      ctx.globalAlpha = noHover.matches ? 0.8 : 0.55 + 0.45 * Math.max(0, 1 - d.pd / fade);
       ctx.fillStyle = colors.fills[d.fill];
       ctx.beginPath();
       ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2);
@@ -133,6 +139,8 @@
   addEventListener(
     "pointermove",
     (e) => {
+      // Touch only reports a position until the scroll starts, so lines would flash.
+      if (e.pointerType !== "mouse") return;
       pointer.x = e.clientX;
       pointer.y = e.clientY;
       if (reducedMotion.matches) draw();
@@ -153,11 +161,6 @@
       init();
       draw();
     }, 150);
-  });
-
-  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => {
-    readColors();
-    draw();
   });
 
   readColors();

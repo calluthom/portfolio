@@ -1,32 +1,17 @@
 :root {
-  color-scheme: light dark;
-  --bg: #f7f8fa;
-  --text: #0f172a;
-  --muted: #5b6475;
-  --border: rgb(15 23 42 / 0.12);
-  --tag-bg: #e7eaf0;
-  --tag-text: #1e293b;
-  --dot: #2f7fd1;
-  --accent: #e5484d;
-  --yellow: #d4a20f;
-  --purple: #8e4ec6;
+  color-scheme: dark;
+  --bg: #080b14;
+  --text: #e8ecf4;
+  --muted: #9aa3b5;
+  --border: rgb(148 163 184 / 0.18);
+  --tag-bg: #1c2333;
+  --tag-text: #dbe2ee;
+  --dot: #51a2e9;
+  --accent: #ff4d5a;
+  --yellow: #ffd23f;
+  --purple: #b07cff;
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #080b14;
-    --text: #e8ecf4;
-    --muted: #9aa3b5;
-    --border: rgb(148 163 184 / 0.18);
-    --tag-bg: #1c2333;
-    --tag-text: #dbe2ee;
-    --dot: #51a2e9;
-    --accent: #ff4d5a;
-    --yellow: #ffd23f;
-    --purple: #b07cff;
-  }
 }
 
 * {
@@ -52,7 +37,7 @@ body {
   width: 100%;
   height: 100%;
   display: block;
-  opacity: 0.3;
+  opacity: 0.4;
 }
 
 main {
