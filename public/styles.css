@@ -32,13 +32,16 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+/* Lives on the hero only and fades to the background before the résumé starts. */
 .dots {
-  position: fixed;
-  inset: 0;
+  position: absolute;
+  top: 0;
+  left: 0;
   width: 100%;
-  height: 100%;
+  height: 100svh;
   display: block;
   opacity: 0.4;
+  mask-image: linear-gradient(to bottom, #000 50%, transparent);
 }
 
 main {
@@ -143,9 +146,33 @@ html {
   letter-spacing: -0.03em;
 }
 
-.hero .sub {
+.hero .line {
   display: block;
+}
+
+.hero .sub {
   color: var(--muted);
+}
+
+/* Each line rises in a beat after the one before it. */
+.hero .line,
+.hero-meta {
+  animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.hero .sub {
+  animation-delay: 0.15s;
+}
+
+.hero-meta {
+  animation-delay: 0.3s;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(32px);
+  }
 }
 
 .hero .hl {
@@ -210,7 +237,9 @@ html {
     scroll-behavior: auto;
   }
 
-  .scroll-cue {
+  .scroll-cue,
+  .hero .line,
+  .hero-meta {
     animation: none;
   }
 }
@@ -220,6 +249,8 @@ html {
   align-items: center;
   gap: 6px;
   font-size: 12px;
+  /* A tall line box leaves the mono glyphs sitting above the icon's centre. */
+  line-height: 1;
 }
 
 .location .icon {
@@ -263,6 +294,17 @@ html {
 .job-head img,
 .project img {
   border-radius: 3px;
+}
+
+.job-head h3 a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+}
+
+.job-head h3 a:hover {
+  text-decoration: underline;
 }
 
 .dates {

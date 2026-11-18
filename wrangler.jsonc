@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "portfolio",
+  "compatibility_date": "2026-11-01",
+  // Static site with no build step: serve public/ as-is.
+  "assets": {
+    "directory": "./public"
+  }
+}

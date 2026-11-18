@@ -14,8 +14,8 @@
 
   <header class="hero">
     <h1>
-      Hi. I'm <span class="hl">Callum</span>.
-      <span class="sub">I'm a <span class="nowrap"><span class="hl">Software Engineer</span>.</span></span>
+      <span class="line">Hi. I'm <span class="hl">Callum</span>.</span>
+      <span class="line sub">I'm a <span class="nowrap"><span class="hl">Software Engineer</span>.</span></span>
     </h1>
     <div class="hero-meta">
       <p class="location">
@@ -23,7 +23,7 @@
         Victoria, BC, Canada
       </p>
       <nav class="socials" aria-label="Links">
-        <!-- TODO: add a personal email: <a href="mailto:you@example.com" aria-label="Email"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a> -->
+        <a href="mailto:callum.thomaswork@gmail.com" aria-label="Email"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a>
         <a href="https://github.com/calluthom" aria-label="GitHub">
           <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
         </a>
@@ -47,6 +47,7 @@
         Victoria, BC, Canada
       </p>
       <nav class="socials" aria-label="Links">
+        <a href="mailto:callum.thomaswork@gmail.com" aria-label="Email"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a>
         <a href="https://github.com/calluthom" aria-label="GitHub">
           <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
         </a>
@@ -59,15 +60,24 @@
     <section aria-labelledby="about">
       <h2 id="about">About</h2>
       <p>
-        I've shipped software to just about every screen people use: phones, browsers, and the TV in
-        your living room. Over 7+ years I've built production web and mobile apps in TypeScript,
-        React and React Native, with a focus on scalable architecture, clean UI composition, and
-        codebases that stay maintainable at millions of users.
+        Phones, browsers, the TV in your living room: I've shipped software to just about every
+        screen people use. With 7+ years of experience, I've built production web and mobile apps in TypeScript,
+        React, React Native, and native mobile, with a focus on architecture at scale, well-tested systems, thoughtful UX, and
+        codebases that stay maintainable.
       </p>
       <p>
-        I like owning features end to end, from API design and data flow with backend teams through
-        to a reliable release. Working across cross-platform and native mobile has given me a
-        pragmatic take on performance, usability and long-term maintainability. Today I'm building
+        AI is a core part of how I work. It helps me ship faster without letting quality
+        slip. Lately I've used it for agent-driven end-to-end testing and in data pipelines that
+        gather sourced political facts from across the web.
+      </p>
+      <p>
+        Building apps from start to release is where I'm happiest, from business requirements
+        and spec through implementation and the final polish. Years of shipping to millions of users have sharpened my eye for
+        UX, and working across cross-platform and native mobile taught me to be pragmatic about
+        performance and long-term maintainability.
+      </p>
+      <p>
+        Today I'm building
         <a class="inline-logo" href="https://www.change.vote/"><img src="images/logos/change.vote.png" alt="" width="12" height="12">Change.Vote</a>,
         helping voters understand what's on their ballot.
       </p>
@@ -78,7 +88,7 @@
 
       <article class="job">
         <div class="job-head">
-          <h3><img src="images/logos/change.org.png" alt="" width="16" height="16"> Change.org</h3>
+          <h3><a href="https://www.change.org/"><img src="images/logos/change.org.png" alt="" width="16" height="16"> Change.org</a></h3>
           <span class="badge">Remote</span>
           <span class="dates">Feb 2026 – Present</span>
         </div>
@@ -89,9 +99,11 @@
           a civic-tech platform that helps voters research what's on their ballot.
         </p>
         <ul>
-          <li>Moved sign-in from Firebase to BetterAuth across the API, web app and auth service in a single cut-over, with a CI guard against regressions.</li>
-          <li>Made the slowest ballot page 20× faster (6s → 0.3s) by bounding a database join, with no schema change.</li>
-          <li>Leading a pilot of agentic end-to-end testing to cut flaky tests.</li>
+          <li>Built the guided ballot experience: a map-based location flow and race-by-race picks that walk voters through everything on their ballot.</li>
+          <li>Shipped user-created voter guides and endorsements end to end, with shareable social cards and Google, Facebook and TikTok sign-in.</li>
+          <li>Made the slowest ballot pages up to 20× faster (6s → 0.3s) by bounding database joins and batching N+1 queries.</li>
+          <li>Built a dashboard that lets non-engineers run and debug AI-generated candidate content.</li>
+          <li>Wrote Playwright end-to-end suites for sign-up and sign-in, and now lead a pilot of agent-driven end-to-end testing to cut flaky tests.</li>
         </ul>
         <ul class="tags" aria-label="Technologies">
           <li>TypeScript</li><li>React</li><li>Next.js</li><li>NestJS</li><li>GraphQL</li><li>Prisma</li><li>Postgres</li><li>Playwright</li>
@@ -100,7 +112,7 @@
 
       <article class="job">
         <div class="job-head">
-          <h3><img src="images/logos/base1.com.png" alt="" width="16" height="16"> BASE1</h3>
+          <h3><a href="https://base1.com/"><img src="images/logos/base1.com.png" alt="" width="16" height="16"> BASE1</a></h3>
           <span class="badge">Hybrid</span>
           <span class="dates">Feb 2023 – Feb 2026</span>
         </div>
@@ -111,7 +123,7 @@
         </p>
         <ul>
           <li>Owned new features, fixes and refactors from architecture and component design through release, with a focus on scalability, reliability and long-term maintainability.</li>
-          <li>Built e-commerce mobile apps in Flutter and native iOS and Android for clients with millions of users, prioritizing clean architecture and strong typing.</li>
+          <li>Built e-commerce mobile apps in Flutter and native iOS and Android for clients with millions of users, including Costco, prioritizing clean architecture and strong typing.</li>
         </ul>
         <ul class="tags" aria-label="Technologies">
           <li>TypeScript</li><li>React</li><li>React Native</li><li>Flutter</li><li>iOS</li><li>Android</li><li>E-commerce</li>
@@ -120,7 +132,7 @@
 
       <article class="job">
         <div class="job-head">
-          <h3><img src="images/logos/reelgood.com.png" alt="" width="16" height="16"> Reelgood</h3>
+          <h3><a href="https://reelgood.com/"><img src="images/logos/reelgood.com.png" alt="" width="16" height="16"> Reelgood</a></h3>
           <span class="badge">Remote</span>
           <span class="dates">Jun 2019 – Sep 2022</span>
         </div>
@@ -135,13 +147,13 @@
           <li>Led the refactor of the legacy native apps, improving performance, maintainability and cross-platform interoperability.</li>
         </ul>
         <ul class="tags" aria-label="Technologies">
-          <li>JavaScript</li><li>TypeScript</li><li>React</li><li>Redux</li><li>Node.js</li><li>Swift</li><li>iOS</li><li>Android</li><li>TV Platforms (LG, Fire TV, Shield)</li>
+          <li>JavaScript</li><li>TypeScript</li><li>React</li><li>Redux</li><li>Node.js</li><li>Cordova</li><li>Swift</li><li>iOS</li><li>Android</li><li>TV Platforms (LG, Fire TV, Shield)</li>
         </ul>
       </article>
 
       <article class="job">
         <div class="job-head">
-          <h3><img src="images/logos/rdbrck.com.png" alt="" width="16" height="16"> Redbrick</h3>
+          <h3><a href="https://rdbrck.com/"><img src="images/logos/rdbrck.com.png" alt="" width="16" height="16"> Redbrick</a></h3>
           <span class="badge">Co-op</span>
           <span class="dates">May 2017 – Aug 2017</span>
         </div>
@@ -178,6 +190,14 @@
       <ul class="tags">
         <li>TypeScript</li><li>JavaScript</li><li>React / Next.js</li><li>React Native</li><li>Flutter</li><li>Swift / SwiftUI</li><li>Node.js / NestJS</li><li>GraphQL</li><li>Postgres / Prisma</li><li>Playwright</li><li>CI/CD</li><li>Performance</li><li>TV Platforms</li><li>App Store Releases</li>
       </ul>
+    </section>
+
+    <section aria-labelledby="hobbies">
+      <h2 id="hobbies">Hobbies</h2>
+      <p>
+        <span aria-hidden="true">♞</span> Chess:
+        <a href="https://www.chess.com/play/online/new?opponent=lionlylion">play me on chess.com</a>
+      </p>
     </section>
   </main>
 </body>

@@ -36,8 +36,8 @@
 
   function resize() {
     const dpr = Math.min(devicePixelRatio || 1, 2);
-    w = innerWidth;
-    h = innerHeight;
+    w = canvas.clientWidth;
+    h = canvas.clientHeight;
     fade = Math.max(w, h) * 0.6;
     canvas.width = w * dpr;
     canvas.height = h * dpr;
@@ -131,9 +131,21 @@
   }
 
   function loop() {
-    step();
-    draw();
+    // Skip the work once the hero has scrolled out of view.
+    if (scrollY < h) {
+      step();
+      draw();
+    }
     requestAnimationFrame(loop);
+  }
+
+  // The canvas scrolls with the page, so map the viewport pointer into page space.
+  let client = null;
+  function syncPointer() {
+    if (!client) return;
+    pointer.x = client.x;
+    pointer.y = client.y + scrollY;
+    if (reducedMotion.matches) draw();
   }
 
   addEventListener(
@@ -141,15 +153,17 @@
     (e) => {
       // Touch only reports a position until the scroll starts, so lines would flash.
       if (e.pointerType !== "mouse") return;
-      pointer.x = e.clientX;
-      pointer.y = e.clientY;
-      if (reducedMotion.matches) draw();
+      client = { x: e.clientX, y: e.clientY };
+      syncPointer();
     },
     { passive: true },
   );
 
+  addEventListener("scroll", syncPointer, { passive: true });
+
   document.addEventListener("pointerout", (e) => {
     if (e.relatedTarget) return;
+    client = null;
     pointer.x = pointer.y = -1e4;
     if (reducedMotion.matches) draw();
   });
