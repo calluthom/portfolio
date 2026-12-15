@@ -2,6 +2,8 @@
 
 My portfolio site: a single page built with plain HTML, CSS and a little JavaScript. No framework, no build step.
 
+I build and maintain it with AI coding agents. [AGENTS.md](AGENTS.md) holds the instructions they follow.
+
 ## What's in it
 
 ```
@@ -14,6 +16,8 @@ public/
   index.md      résumé as Markdown
   resume.json   résumé as JSON
 wrangler.jsonc  Cloudflare config (serves public/ as static assets)
+AGENTS.md       instructions for AI coding agents
+CLAUDE.md       points Claude Code at AGENTS.md
 ```
 
 ## Run it locally
