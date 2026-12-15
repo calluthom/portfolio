@@ -21,11 +21,13 @@ Building apps from start to release is where I'm happiest, from business require
 
 ## Skills
 
-- Languages: TypeScript, JavaScript, Swift
-- Frontend and mobile: React / Next.js, React Native, Flutter, Swift / SwiftUI, TV Platforms
-- Backend: Node.js / NestJS, GraphQL, Postgres / Prisma
-- Delivery: Playwright, CI/CD, Performance, App Store Releases
-- AI: Coding agents (Claude, Codex), agent skills, LLM workflows, LangSmith
+- Languages: TypeScript, JavaScript, SQL, Swift, Kotlin, Dart
+- Frontend: React, Next.js, Redux, Tailwind, MapLibre
+- Mobile & TV: React Native, Flutter, Swift / SwiftUI, iOS, Android, TV Platforms (LG, Fire TV, Shield)
+- Backend: Node.js, NestJS, GraphQL, REST, Postgres, Prisma, Redis & BullMQ, Firebase Auth
+- AI: Coding Agents (Claude, Codex), Agent Skills, LLM Workflows, LangSmith
+- Infrastructure: AWS, Vercel, Cloudflare Workers, Docker, GitHub Actions, Sentry
+- Practice: E2E & Integration Testing (Playwright), CI/CD, Performance Optimization, App Store Releases
 
 ## Experience
 

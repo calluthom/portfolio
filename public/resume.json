@@ -17,22 +17,80 @@
     }
   ],
   "skills": [
-    "TypeScript",
-    "JavaScript",
-    "React / Next.js",
-    "React Native",
-    "Flutter",
-    "Swift / SwiftUI",
-    "Node.js / NestJS",
-    "GraphQL",
-    "Postgres / Prisma",
-    "Playwright",
-    "CI/CD",
-    "Performance",
-    "TV Platforms",
-    "App Store Releases",
-    "LLM workflows",
-    "Coding agents"
+    {
+      "group": "Languages",
+      "items": [
+        "TypeScript",
+        "JavaScript",
+        "SQL",
+        "Swift",
+        "Kotlin",
+        "Dart"
+      ]
+    },
+    {
+      "group": "Frontend",
+      "items": [
+        "React",
+        "Next.js",
+        "Redux",
+        "Tailwind",
+        "MapLibre"
+      ]
+    },
+    {
+      "group": "Mobile & TV",
+      "items": [
+        "React Native",
+        "Flutter",
+        "Swift / SwiftUI",
+        "iOS",
+        "Android",
+        "TV Platforms (LG, Fire TV, Shield)"
+      ]
+    },
+    {
+      "group": "Backend",
+      "items": [
+        "Node.js",
+        "NestJS",
+        "GraphQL",
+        "REST",
+        "Postgres",
+        "Prisma",
+        "Redis & BullMQ",
+        "Firebase Auth"
+      ]
+    },
+    {
+      "group": "AI",
+      "items": [
+        "Coding Agents (Claude, Codex)",
+        "Agent Skills",
+        "LLM Workflows",
+        "LangSmith"
+      ]
+    },
+    {
+      "group": "Infrastructure",
+      "items": [
+        "AWS",
+        "Vercel",
+        "Cloudflare Workers",
+        "Docker",
+        "GitHub Actions",
+        "Sentry"
+      ]
+    },
+    {
+      "group": "Practice",
+      "items": [
+        "E2E & Integration Testing (Playwright)",
+        "CI/CD",
+        "Performance Optimization",
+        "App Store Releases"
+      ]
+    }
   ],
   "work": [
     {

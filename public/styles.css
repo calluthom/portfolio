@@ -372,6 +372,41 @@ html {
   line-height: 1.6;
 }
 
+/* Skills */
+.skills {
+  display: grid;
+  grid-template-columns: 9.5rem 1fr;
+  gap: 10px 16px;
+  margin: 0;
+}
+
+.skills dt {
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.skills dd {
+  margin: 0;
+}
+
+.skills .tags li {
+  font-family: var(--mono);
+  font-size: 12px;
+}
+
+@media (max-width: 520px) {
+  .skills {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .skills dd {
+    margin-bottom: 10px;
+  }
+}
+
 /* Projects */
 .project {
   max-width: 320px;
