@@ -50,15 +50,15 @@
 
   function seed() {
     seededWidth = w;
-    // Density by area, capped so large monitors stay cheap.
-    const count = Math.min(1000, Math.round((w * h) / 1600));
+    // Density by area, capped so very large monitors stay cheap.
+    const count = Math.min(5000, Math.round((w * h) / 1100));
     dots = Array.from({ length: count }, (_, i) => ({
       i,
       x: Math.random() * w,
       y: Math.random() * h,
       vx: (Math.random() - 0.5) * 2 * SPEED,
       vy: (Math.random() - 0.5) * 2 * SPEED,
-      r: 0.4 + Math.random() * 1.1,
+      r: 0.5 + Math.random() * 1.2,
       fill: pickFill(),
       pd: 0,
     }));
@@ -89,7 +89,7 @@
       grid[cy * cols + cx].push(d);
 
       // Every dot keeps a visible baseline; the pointer brightens the ones near it.
-      ctx.globalAlpha = noHover.matches ? 0.8 : 0.55 + 0.45 * Math.max(0, 1 - d.pd / fade);
+      ctx.globalAlpha = noHover.matches ? 0.9 : 0.7 + 0.3 * Math.max(0, 1 - d.pd / fade);
       ctx.fillStyle = colors.fills[d.fill];
       ctx.beginPath();
       ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2);
