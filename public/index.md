@@ -45,7 +45,7 @@ Full-stack engineer on Change.Vote, Change.org's AI-powered civic-tech platform 
 
 Stack: TypeScript, React, Next.js, NestJS, GraphQL, Prisma, Postgres, Playwright, AWS, LLM workflows, LangSmith
 
-### Functional Consultant, BASE1
+### Technical Consultant, BASE1
 
 Hybrid · Feb 2023 – Feb 2026
 
