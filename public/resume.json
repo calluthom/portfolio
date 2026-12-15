@@ -1,0 +1,147 @@
+{
+  "name": "Callum Thomas",
+  "jobTitle": "Software Engineer",
+  "summary": "I'm an AI-native full-stack engineer. Coding agents write, review and test code alongside me every day, and I care just as much about making that workflow better for the whole team.\n\nBefore Change.Vote, I shipped software to just about every screen people use: phones, browsers, the TV in your living room. Years of shipping to millions of users sharpened my eye for UX and taught me to be pragmatic about performance and long-term maintainability.",
+  "location": "Victoria, BC, Canada",
+  "email": "callum.thomaswork@gmail.com",
+  "telephone": null,
+  "url": "https://callumthomas.ca",
+  "profiles": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/calluthom"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/callumthomas-developer"
+    }
+  ],
+  "skills": [
+    "TypeScript",
+    "JavaScript",
+    "React / Next.js",
+    "React Native",
+    "Flutter",
+    "Swift / SwiftUI",
+    "Node.js / NestJS",
+    "GraphQL",
+    "Postgres / Prisma",
+    "Playwright",
+    "CI/CD",
+    "Performance",
+    "TV Platforms",
+    "App Store Releases",
+    "LLM workflows",
+    "Coding agents"
+  ],
+  "work": [
+    {
+      "company": "Change.org",
+      "title": "Software Engineer",
+      "location": "Remote",
+      "start": "2026-02",
+      "end": "2026-12",
+      "description": "Full-stack engineer on Change.Vote, Change.org's AI-powered civic-tech platform that walked voters through their ballot for the 2026 US midterms.",
+      "highlights": [
+        "Improved the team's AI-native engineering workflow, where AI coding agents (Claude, Codex) wrote, reviewed and tested code. Created shared agent skills for test planning, building new AI features and recovering knowledge files.",
+        "Strengthened the CI and testing that AI-written code relied on, including API integration tests that caught inefficient database patterns before they merged.",
+        "Led a feasibility spike on AI-driven end-to-end testing, benchmarking many runs across multiple models for cost, reliability and coverage.",
+        "Built a dashboard that let non-engineers run, monitor and debug AI workflows producing candidate summaries, voting records and stances on ballot measures.",
+        "Led the flagship \"Your Ballot\" experience and shipped voter guides and endorsements end to end, from design to production."
+      ],
+      "stack": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "NestJS",
+        "GraphQL",
+        "Prisma",
+        "Postgres",
+        "Playwright",
+        "AWS",
+        "LLM workflows",
+        "LangSmith"
+      ]
+    },
+    {
+      "company": "BASE1",
+      "title": "Functional Consultant",
+      "location": "Hybrid",
+      "start": "2023-02",
+      "end": "2026-02",
+      "description": "Worked on large-scale, consumer-facing apps built with TypeScript and React Native, used by millions of people.",
+      "highlights": [
+        "Owned new features, fixes and refactors from architecture and component design through release.",
+        "Built e-commerce mobile apps in Flutter and native iOS and Android for clients with millions of users, including Costco."
+      ],
+      "stack": [
+        "TypeScript",
+        "React",
+        "React Native",
+        "Flutter",
+        "iOS",
+        "Android",
+        "E-commerce"
+      ]
+    },
+    {
+      "company": "Reelgood",
+      "title": "Front-end Developer → Mobile Developer",
+      "location": "Remote",
+      "start": "2019-06",
+      "end": "2022-09",
+      "description": "Started on web and TV, then moved to mobile in March 2020.",
+      "highlights": [
+        "Built web apps in React, Redux and Node.js, and cross-platform TV apps for LG Smart TV, Nvidia Shield and Amazon Fire TV.",
+        "Shipped production apps to the Amazon Fire App Store, Google Play Store and LG Content Store.",
+        "Developed, tested and deployed iOS and Android apps, taking projects from mockups to production.",
+        "Led the refactor of the legacy native apps, improving performance, maintainability and cross-platform interoperability."
+      ],
+      "stack": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Redux",
+        "Node.js",
+        "Cordova",
+        "Swift",
+        "iOS",
+        "Android",
+        "TV Platforms"
+      ]
+    },
+    {
+      "company": "Redbrick",
+      "title": "Quality Assurance Analyst (Co-op)",
+      "location": null,
+      "start": "2017-05",
+      "end": "2017-08",
+      "description": "Wrote and ran test plans for web and software releases in an Agile team, tracking issues through to release in Jira.",
+      "highlights": [],
+      "stack": [
+        "Test Planning",
+        "Python",
+        "Jira"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "NextMeetingBar",
+      "description": "A native macOS menu bar app that shows your next meeting and pings you before it starts. Reads the calendars macOS already syncs, so there's no OAuth and no API keys.",
+      "stack": [
+        "Swift",
+        "SwiftUI",
+        "EventKit"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Victoria",
+      "degree": "BSc, Computer Science",
+      "start": "2014",
+      "end": "2019"
+    }
+  ]
+}

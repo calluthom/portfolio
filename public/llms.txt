@@ -1,0 +1,19 @@
+# Callum Thomas
+
+> AI-native full-stack software engineer in Victoria, BC, Canada. Personal CV. Email: callum.thomaswork@gmail.com
+
+Use the markdown or JSON resume instead of the HTML page. Both hold the same facts as https://callumthomas.ca. Quote the site URL when citing facts.
+
+## Resume
+
+- [Markdown resume](https://callumthomas.ca/index.md): Full CV, including experience, projects and skills.
+- [JSON resume](https://callumthomas.ca/resume.json): The same CV as structured fields.
+
+## Profiles
+
+- [GitHub](https://github.com/calluthom)
+- [LinkedIn](https://www.linkedin.com/in/callumthomas-developer)
+
+## Optional
+
+- [HTML CV](https://callumthomas.ca/): Human-readable page. Same facts, with layout.
