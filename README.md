@@ -1,4 +1,6 @@
-# callumthomas.ca
+# [callumthomas.ca](https://callumthomas.ca)
+
+**Live site: [callumthomas.ca](https://callumthomas.ca)**
 
 My portfolio site: a single page built with plain HTML, CSS and a little JavaScript. No framework, no build step.
 
