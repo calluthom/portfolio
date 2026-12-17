@@ -2,7 +2,7 @@
 
 > Software Engineer in Victoria, BC, Canada. Canonical page: https://callumthomas.ca
 
-I'm an AI-native Full Stack Developer. Coding agents write, review and test code alongside me every day, and I care just as much about making that workflow better for the whole team.
+I'm an Ai-Native Full Stack Developer. Coding agents write, review and test code alongside me every day, and I care just as much about making that workflow better for the whole team.
 
 At Change.Vote, I created shared agent skills for test planning and building new AI features, and wrote agent instructions so AI only added integration tests where they were worth it. I also led a spike benchmarking AI-driven end-to-end testing across models for cost and reliability, and built tools that let non-engineers run the AI workflows behind candidate summaries, voting records and stances on ballot measures.
 
@@ -37,7 +37,7 @@ Remote · Feb 2026 – Dec 2026
 
 Full Stack Developer on Change.Vote, Change.org's AI-powered civic-tech platform that walked voters through their ballot for the 2026 US midterms.
 
-- Improved the team's AI-native engineering workflow, where AI coding agents (Claude, Codex) wrote, reviewed and tested code. Created shared agent skills for test planning, building new AI features and recovering knowledge files, which made AI-assisted delivery more consistent and repeatable across the team.
+- Improved the team's Ai-Native engineering workflow, where AI coding agents (Claude, Codex) wrote, reviewed and tested code. Created shared agent skills for test planning, building new AI features and recovering knowledge files, which made AI-assisted delivery more consistent and repeatable across the team.
 - Strengthened the CI and testing that AI-written code relied on. Made checks more reliable and introduced API integration tests that caught inefficient database patterns before they merged, plus agent instructions so AI only wrote integration tests where they added real value.
 - Led a feasibility spike on AI-driven end-to-end testing. Benchmarked many runs across multiple models and compared cost, reliability and coverage to decide whether AI could take over E2E testing.
 - Built a dashboard that let non-engineers run, monitor and debug AI attributes: model-driven workflows that used our deep-research platform to produce candidate summaries, voting records and public stances on ballot measures.

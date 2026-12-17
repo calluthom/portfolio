@@ -1,7 +1,7 @@
 {
   "name": "Callum Thomas",
   "jobTitle": "Software Engineer",
-  "summary": "I'm an AI-native Full Stack Developer. Coding agents write, review and test code alongside me every day, and I care just as much about making that workflow better for the whole team.\n\nBefore Change.Vote, I shipped software to just about every screen people use: phones, browsers, the TV in your living room. Years of shipping to millions of users sharpened my eye for UX and taught me to be pragmatic about performance and long-term maintainability.",
+  "summary": "I'm an Ai-Native Full Stack Developer. Coding agents write, review and test code alongside me every day, and I care just as much about making that workflow better for the whole team.\n\nBefore Change.Vote, I shipped software to just about every screen people use: phones, browsers, the TV in your living room. Years of shipping to millions of users sharpened my eye for UX and taught me to be pragmatic about performance and long-term maintainability.",
   "location": "Victoria, BC, Canada",
   "email": "callum.thomaswork@gmail.com",
   "telephone": null,
@@ -101,7 +101,7 @@
       "end": "2026-12",
       "description": "Full Stack Developer on Change.Vote, Change.org's AI-powered civic-tech platform that walked voters through their ballot for the 2026 US midterms.",
       "highlights": [
-        "Improved the team's AI-native engineering workflow, where AI coding agents (Claude, Codex) wrote, reviewed and tested code. Created shared agent skills for test planning, building new AI features and recovering knowledge files.",
+        "Improved the team's Ai-Native engineering workflow, where AI coding agents (Claude, Codex) wrote, reviewed and tested code. Created shared agent skills for test planning, building new AI features and recovering knowledge files.",
         "Strengthened the CI and testing that AI-written code relied on, including API integration tests that caught inefficient database patterns before they merged.",
         "Led a feasibility spike on AI-driven end-to-end testing, benchmarking many runs across multiple models for cost, reliability and coverage.",
         "Built a dashboard that let non-engineers run, monitor and debug AI workflows producing candidate summaries, voting records and stances on ballot measures.",
